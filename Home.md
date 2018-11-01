@@ -1,4 +1,4 @@
-# Welcome to the Brainstorm wiki!
+# Welcome to the GameGym wiki!
 
 A project meant to kickstart new ideas you'd be too afraid to try as full projects. An incubator to end all incubators!
 <br><br>
