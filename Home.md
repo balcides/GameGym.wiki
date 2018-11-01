@@ -24,3 +24,12 @@ This isn't so much a milestone list as it is ideas I wanted to explore with this
 * Space/plane shooter (1942 Clone)
 * Wow clone (pre-text to TronMMO)
 <br><br>
+
+# Common Lib
+Here are some examples of scripts probably needed across different prototypes
+* playerScore.cs
+* Menu.cs
+* FPScounter.cs (really handy)
+* collectPointsPopup.cs
+* assetManager.cs
+* gameMaster.cs
