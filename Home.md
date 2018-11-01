@@ -1,3 +1,4 @@
+![](https://i.pinimg.com/originals/15/06/20/150620f8a3256be0f99ed275e98d8d4c.jpg)
 # Welcome to the GameGym wiki!
 
 A project meant to kickstart new ideas you'd be too afraid to try as full projects. An incubator to end all incubators!
