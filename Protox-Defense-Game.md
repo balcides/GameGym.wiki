@@ -16,4 +16,5 @@ For our first playable, there are minimal elements we need to make it happen. Th
 * gameManager.cs
 * gameMenu.cs
 * XRPG.cs(optional, may incorporate this in gameManager.cs)
+* enemyAI.cs
 * ...
