@@ -15,6 +15,6 @@ For our first playable, there are minimal elements we need to make it happen. Th
 ### Game Files
 * gameManager.cs
 * gameMenu.cs
-* XRPG.cs(optional, may incorporate this in gameManager.cs)
+* unit.cs(also the birthplace of XRPG class, attaches to anything go give it hp, speed, etc.)
 * enemyAI.cs
 * ...
