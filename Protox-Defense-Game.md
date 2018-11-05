@@ -13,10 +13,10 @@ One more interesting mechanic per round is to do like what I did back on ZombieT
 For our first playable, there are minimal elements we need to make it happen. The countdown, collision, pause might be optional, choosing cannons and space, xp update-auto, cannon auto firing rate, horde spawning, rounds 1 - 10, time of day is optional, point high score at the end is optional but motivating so I'll probably add it in, and there's no AI thank goodness. We'll test it for iOS. The hardest part may be the horde running towards the command center (oh yeah, the hp for everything is a thing), and the aim target system would probably be the hardest part. Getting something to follow it's path towards something from current location to target would have to be a thing. That's pillar. Also, may need to create  new class called a unit class. But that's too generic. I wish I could call it a Protox class. RPGUnit class? Too nerdy. RPGX class sounds kind of cool. XRPG also sounds better. It's a class that would contain all the things you need for all the units: HP, XP, Speed, Attack, Defense Level, and nothing more than that yet. All units would have this. Not sure I need any other class at the moment. One method would handle auto aim at target, maybe that should be part of a common game mechanics class and then there's game rules class which would handle player win/loss, rounds, xp, etc. We can put it all in one place/script for now and when it gets too big, or when you need to apply them per unit, do so. For example, the XRPG class is per unit. The menu buttons class is something I'd need probably for multiple games. The Gamemanager class goes to the camera, etc. Dynamic day change stuff would happens I guess in game manager until it needs it's own. Ok, here are the files minimum we need for First Playable:<br>
 
 ### Game Files
-* gameManager.cs - (camera) Rules, player win/defeat, total score, kills, etc. 
-* gameMenu.cs - (menu buttons) Handles what loads with what button on game start
-* playerMechanics.cs - (player transforms) Handles xp upgrade system and add to selection on screen and placement. Also enabled if a unit is a command center. 
-* unit.cs - (player/enemy transforms) also the birthplace of XRPG class, attaches to anything go give it hp, speed, etc.)
-* enemyAI.cs - (enemy transforms) Enemy behavior on collision and spawn to be placed on enemy units
-* spawner.cs - (enemy transform) Spawns enemy
+* **gameManager.cs** - (camera) Rules, player win/defeat, total score, kills, etc. 
+* **gameMenu.cs** - (menu buttons) Handles what loads with what button on game start
+* **playerMechanics.cs** - (player transforms) Handles xp upgrade system and add to selection on screen and placement. Also enabled if a unit is a command center. 
+* **unit.cs** - (player/enemy transforms) also the birthplace of XRPG class, attaches to anything go give it hp, speed, etc.)
+* **enemyAI.cs** - (enemy transforms) Enemy behavior on collision and spawn to be placed on enemy units
+* **spawner.cs** - (enemy transform) Spawns enemy
 * ...
