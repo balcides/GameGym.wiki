@@ -1,0 +1,2 @@
+# Design
+This is basically emulating the style of placing protoss cannons in the desert against a horde of insects or whatnot in a tower-defense type setting. You defend a command center or some type of thing and it has HP. Each horde you kill earns XP and each rush lasts a few minutes. There should probably be a countdown timer and later a fancy bar. Each cannon would do small amounts of damage but perhaps with each kill you can either gain xp that is used in the store to buy another weapon or something like that. 
